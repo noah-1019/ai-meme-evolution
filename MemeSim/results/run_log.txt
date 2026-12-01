@@ -1,0 +1,187 @@
+
+========================================================================
+Stage 1: validation against the analytic results
+========================================================================
+(a) one proposition, 125 cases, N = 100000
+    max |analytic - iterated recursion| = 5.00e-06
+    max |analytic - Wright-Fisher mean| = 0.0011
+(b) single-peak landscape, σ = 2, ν = 0
+    L =  5: μ_c exact 0.1294 (ln σ/L = 0.1386); max err class model 1.9e-11, WF 0.0007
+    L = 10: μ_c exact 0.0670 (ln σ/L = 0.0693); max err class model 1.8e-12, WF 0.0003
+    L = 20: μ_c exact 0.0341 (ln σ/L = 0.0347); max err class model 2.7e-12, WF 0.0002
+(c) multiplicative, L = 10: max |p*^L - master| = 5.83e-16, max |p* - per-site truth| = 2.54e-13
+(d) nonlinear iteration vs Perron eigenvector: max difference 2.3e-13
+    (eigenvalue λ₀ equals the equilibrium mean fitness)
+(e) copying lineages (μ = 0.05, ν = 0.01, 2000000 lineages): fact half-life 11.20 copies
+    max |memory sim - λⁿ| = 0.0008, max |I sim - I theory| = 0.0005 bits
+    information halves after 5 copies; the memory λⁿ halves after 11.2
+
+[stage1_validate.jl finished in 9.6 s]
+
+========================================================================
+Stage 2: finite populations
+========================================================================
+(a) r = 1.5, μ = 0.20, ν = 0.01, analytic p* = 0.4269
+    wf    N =    100: mean 0.4161, sd 0.0861
+    wf    N =   1000: mean 0.4239, sd 0.0254
+    wf    N =  10000: mean 0.4262, sd 0.0083
+    moran N =    100: mean 0.3828, sd 0.1298
+    moran N =   1000: mean 0.4228, sd 0.0348
+    moran N =  10000: mean 0.4276, sd 0.0105
+(b) median generations until truth is lost (r = 1.5, ν = 0, μ_c = 1/3, cap 50000)
+      μ \ N        16      32      64     128     256     512    1024
+     0.200        36     104     778   >cap    >cap    >cap    >cap 
+     0.250        20      39      95     487   15174   >cap    >cap 
+     0.300        15      23      39      62     114     378    2714
+     0.333        12      17      24      36      57      78     112
+     0.360        11      15      22      26      38      48      61
+     0.400         9      12      16      20      26      31      37
+     0.450         7      10      12      15      18      22      26
+    μ = 0.30, median extinction time, Wright–Fisher vs Moran:
+      N =   32: WF       23, Moran       18
+      N =   64: WF       34, Moran       26
+      N =  128: WF       63, Moran       41
+(c) invasion of one true copy into N = 10000 false copies (r = 1.5, ν = 0)
+    μ = 0.00  R₀ = 1.500  simulated 0.5824 ± 0.0035  branching theory 0.5828
+    μ = 0.05  R₀ = 1.425  simulated 0.5282 ± 0.0035  branching theory 0.5303
+    μ = 0.10  R₀ = 1.350  simulated 0.4741 ± 0.0035  branching theory 0.4693
+    μ = 0.15  R₀ = 1.275  simulated 0.3964 ± 0.0035  branching theory 0.3979
+    μ = 0.20  R₀ = 1.200  simulated 0.3108 ± 0.0033  branching theory 0.3137
+    μ = 0.25  R₀ = 1.125  simulated 0.2103 ± 0.0029  branching theory 0.2137
+    μ = 0.30  R₀ = 1.050  simulated 0.0911 ± 0.0020  branching theory 0.0937
+    μ = 0.35  R₀ = 0.975  simulated 0.0000 ± 0.0000  branching theory 0.0000
+    μ = 0.40  R₀ = 0.900  simulated 0.0000 ± 0.0000  branching theory 0.0000
+    μ = 0.45  R₀ = 0.825  simulated 0.0000 ± 0.0000  branching theory 0.0000
+    μ = 0.50  R₀ = 0.750  simulated 0.0000 ± 0.0000  branching theory 0.0000
+(d) Muller's ratchet: clicks per generation (s = 0.05; each click = the most
+    accurate class remaining is lost for good)
+    U = 0.25  N =    100  n₀ = N e^(-U/s) =      0.67  rate = 0.0556 ± 0.0021
+    U = 0.20  N =    100  n₀ = N e^(-U/s) =      1.83  rate = 0.0390 ± 0.0032
+    U = 0.25  N =    300  n₀ = N e^(-U/s) =      2.02  rate = 0.0358 ± 0.0024
+    U = 0.15  N =    100  n₀ = N e^(-U/s) =      4.98  rate = 0.0276 ± 0.0028
+    U = 0.20  N =    300  n₀ = N e^(-U/s) =      5.49  rate = 0.0230 ± 0.0020
+    U = 0.25  N =   1000  n₀ = N e^(-U/s) =      6.74  rate = 0.0197 ± 0.0016
+    U = 0.10  N =    100  n₀ = N e^(-U/s) =     13.53  rate = 0.0127 ± 0.0018
+    U = 0.15  N =    300  n₀ = N e^(-U/s) =     14.94  rate = 0.0131 ± 0.0012
+    U = 0.20  N =   1000  n₀ = N e^(-U/s) =     18.32  rate = 0.0107 ± 0.0012
+    U = 0.25  N =   3000  n₀ = N e^(-U/s) =     20.21  rate = 0.0092 ± 0.0016
+    U = 0.10  N =    300  n₀ = N e^(-U/s) =     40.60  rate = 0.0049 ± 0.0011
+    U = 0.15  N =   1000  n₀ = N e^(-U/s) =     49.79  rate = 0.0039 ± 0.0010
+    U = 0.20  N =   3000  n₀ = N e^(-U/s) =     54.95  rate = 0.0029 ± 0.0009
+    U = 0.25  N =  10000  n₀ = N e^(-U/s) =     67.38  rate = 0.0029 ± 0.0005
+    U = 0.10  N =   1000  n₀ = N e^(-U/s) =    135.34  rate = 0.0001 ± 0.0002
+    U = 0.15  N =   3000  n₀ = N e^(-U/s) =    149.36  rate = 0.0003 ± 0.0003
+    U = 0.20  N =  10000  n₀ = N e^(-U/s) =    183.16  rate = 0.0001 ± 0.0001
+    U = 0.10  N =   3000  n₀ = N e^(-U/s) =    406.01  rate = 0.0000 ± 0.0000
+    U = 0.15  N =  10000  n₀ = N e^(-U/s) =    497.87  rate = 0.0000 ± 0.0000
+    U = 0.10  N =  10000  n₀ = N e^(-U/s) =   1353.35  rate = 0.0000 ± 0.0000
+
+[stage2_finite_population.jl finished in 45.7 s]
+
+========================================================================
+Stage 3: networks with human and AI agents
+========================================================================
+(a) truth fraction by topology, no AI (r = 1.5, ν = 0.01)
+    complete     μ = 0.10: 0.7078 ± 0.0009   mean field 0.7082   excess same-state edges +NaN
+    complete     μ = 0.20: 0.4245 ± 0.0010   mean field 0.4269   excess same-state edges +NaN
+    ring         μ = 0.10: 0.4212 ± 0.0027   mean field 0.7082   excess same-state edges +0.2548
+    ring         μ = 0.20: 0.1309 ± 0.0010   mean field 0.4269   excess same-state edges +0.1035
+    small-world  μ = 0.10: 0.5278 ± 0.0025   mean field 0.7082   excess same-state edges +0.1971
+    small-world  μ = 0.20: 0.1669 ± 0.0031   mean field 0.4269   excess same-state edges +0.1081
+    scale-free   μ = 0.10: 0.6065 ± 0.0023   mean field 0.7082   excess same-state edges +0.1165
+    scale-free   μ = 0.20: 0.2573 ± 0.0042   mean field 0.4269   excess same-state edges +0.0911
+    effective selection strength fitted at α = 0 (true r = 1.5):
+      complete/random         r_eff = 1.499   max |sim - meanfield(r_eff)| over all α = 0.002
+      ring/random             r_eff = 1.182   max |sim - meanfield(r_eff)| over all α = 0.053
+      small-world/random      r_eff = 1.246   max |sim - meanfield(r_eff)| over all α = 0.023
+      scale-free/random       r_eff = 1.325   max |sim - meanfield(r_eff)| over all α = 0.004
+      scale-free/hubs         r_eff = 1.323   max |sim - meanfield(r_eff)| over all α = 0.022
+      small-world/hubs        r_eff = 1.244   max |sim - meanfield(r_eff)| over all α = 0.025
+(b, c) truth fraction vs AI fraction α
+    AI that hurts truth in mean field:
+      config                      0.0    0.2    0.4    0.6    0.8    1.0
+      mean field                0.708  0.695  0.683  0.672  0.663  0.655
+      complete/random           0.707  0.694  0.682  0.672  0.664  0.656
+      ring/random               0.423  0.501  0.536  0.555  0.566  0.573
+      small-world/random        0.531  0.553  0.568  0.572  0.579  0.581
+      scale-free/random         0.612  0.604  0.602  0.599  0.597  0.594
+      scale-free/hubs           0.611  0.598  0.598  0.597  0.599  0.597
+      small-world/hubs          0.529  0.549  0.566  0.573  0.577  0.584
+    AI that helps truth in mean field:
+      config                      0.0    0.2    0.4    0.6    0.8    1.0
+      mean field                0.708  0.716  0.722  0.726  0.730  0.733
+      complete/random           0.709  0.717  0.722  0.726  0.730  0.733
+      ring/random               0.425  0.589  0.645  0.674  0.692  0.705
+      small-world/random        0.527  0.614  0.653  0.679  0.696  0.708
+      scale-free/random         0.612  0.648  0.670  0.688  0.700  0.707
+      scale-free/hubs           0.609  0.669  0.684  0.690  0.701  0.706
+      small-world/hubs          0.526  0.619  0.657  0.682  0.696  0.706
+
+[stage3_networks.jl finished in 39.1 s]
+
+========================================================================
+Stage 4: limited attention
+========================================================================
+(a) fraction of true posts vs screen size S (p_new = 0.05, q0 = 0.5, μ = 0.10, ν = 0.01)
+    r = 1.0  S =  1: sim 0.2207 ± 0.0033   mean field 0.2233   (unlimited attention 0.2233)   screen entropy 4.07 bits
+    r = 1.0  S =  2: sim 0.2248 ± 0.0049   mean field 0.2233   (unlimited attention 0.2233)   screen entropy 4.51 bits
+    r = 1.0  S =  3: sim 0.2177 ± 0.0015   mean field 0.2233   (unlimited attention 0.2233)   screen entropy 4.98 bits
+    r = 1.0  S =  5: sim 0.2283 ± 0.0018   mean field 0.2233   (unlimited attention 0.2233)   screen entropy 5.50 bits
+    r = 1.0  S = 10: sim 0.2219 ± 0.0031   mean field 0.2233   (unlimited attention 0.2233)   screen entropy 6.35 bits
+    r = 1.0  S = 20: sim 0.2216 ± 0.0017   mean field 0.2233   (unlimited attention 0.2233)   screen entropy 7.25 bits
+    r = 1.0  S = 50: sim 0.2256 ± 0.0044   mean field 0.2233   (unlimited attention 0.2233)   screen entropy 8.47 bits
+    r = 1.5  S =  1: sim 0.2255 ± 0.0028   mean field 0.2233   (unlimited attention 0.6735)   screen entropy 4.03 bits
+    r = 1.5  S =  2: sim 0.4550 ± 0.0048   mean field 0.4969   (unlimited attention 0.6735)   screen entropy 4.40 bits
+    r = 1.5  S =  3: sim 0.5510 ± 0.0041   mean field 0.5773   (unlimited attention 0.6735)   screen entropy 4.74 bits
+    r = 1.5  S =  5: sim 0.6139 ± 0.0021   mean field 0.6240   (unlimited attention 0.6735)   screen entropy 5.11 bits
+    r = 1.5  S = 10: sim 0.6500 ± 0.0019   mean field 0.6512   (unlimited attention 0.6735)   screen entropy 5.87 bits
+    r = 1.5  S = 20: sim 0.6601 ± 0.0014   mean field 0.6629   (unlimited attention 0.6735)   screen entropy 6.76 bits
+    r = 1.5  S = 50: sim 0.6745 ± 0.0008   mean field 0.6694   (unlimited attention 0.6735)   screen entropy 7.90 bits
+    r = 3.0  S =  1: sim 0.2288 ± 0.0029   mean field 0.2233   (unlimited attention 0.8237)   screen entropy 4.04 bits
+    r = 3.0  S =  2: sim 0.7251 ± 0.0022   mean field 0.7442   (unlimited attention 0.8237)   screen entropy 4.11 bits
+    r = 3.0  S =  3: sim 0.7834 ± 0.0013   mean field 0.7886   (unlimited attention 0.8237)   screen entropy 4.35 bits
+    r = 3.0  S =  5: sim 0.8066 ± 0.0005   mean field 0.8073   (unlimited attention 0.8237)   screen entropy 4.81 bits
+    r = 3.0  S = 10: sim 0.8171 ± 0.0003   mean field 0.8166   (unlimited attention 0.8237)   screen entropy 5.62 bits
+    r = 3.0  S = 20: sim 0.8204 ± 0.0005   mean field 0.8204   (unlimited attention 0.8237)   screen entropy 6.48 bits
+    r = 3.0  S = 50: sim 0.8216 ± 0.0004   mean field 0.8224   (unlimited attention 0.8237)   screen entropy 7.56 bits
+(b) r = 1.0, S = 10: 11645 memes, median size 1, top 1% of memes carry 45% of posts, largest 4720
+(b) r = 1.5, S = 10: 11567 memes, median size 1, top 1% of memes carry 55% of posts, largest 4795
+(b) r = 1.5, S =  1: 11446 memes, median size 1, top 1% of memes carry 47% of posts, largest 6544
+(c) fraction of true posts by meme size (posts-weighted):
+    r = 1.0, S = 10: [1+] 0.49  [2+] 0.47  [4+] 0.44  [8+] 0.39  [16+] 0.35  [32+] 0.31  [64+] 0.26  [128+] 0.16  [256+] 0.23  [512+] 0.16  [1024+] 0.14  
+    r = 1.5, S = 10: [1+] 0.45  [2+] 0.43  [4+] 0.44  [8+] 0.47  [16+] 0.50  [32+] 0.48  [64+] 0.65  [128+] 0.68  [256+] 0.68  [512+] 0.69  [1024+] 0.71  
+    r = 1.5, S =  1: [1+] 0.50  [2+] 0.48  [4+] 0.44  [8+] 0.43  [16+] 0.38  [32+] 0.32  [64+] 0.26  [128+] 0.20  [256+] 0.19  [512+] 0.16  [1024+] 0.13  
+(d) the 'hurts' AI (μ = 0.15, ν = 0.10) under limited attention, r = 1.5
+    S =  1: α=0.00 → 0.222 (mf 0.223)  α=0.25 → 0.294 (mf 0.298)  α=0.50 → 0.352 (mf 0.350)  α=0.75 → 0.389 (mf 0.388)  α=1.00 → 0.421 (mf 0.417)  
+    S = 20: α=0.00 → 0.662 (mf 0.663)  α=0.25 → 0.647 (mf 0.652)  α=0.50 → 0.643 (mf 0.643)  α=0.75 → 0.633 (mf 0.635)  α=1.00 → 0.630 (mf 0.628)  
+
+[stage4_attention.jl finished in 5.6 s]
+
+========================================================================
+Stage 5: phase diagrams and finite-size scaling
+========================================================================
+(a) analytic p*(μ, r) written for ν = 0 and ν = 0.01 (6222 points)
+(b) Wright–Fisher N = 1000 vs analytic over 143 grid points: mean bias -0.0004, max |error| 0.0078
+    largest error at μ = 0.15, r = 1.25 (near the threshold r(1-μ) = 1.062)
+(c) p*(α), r = 1.5, humans μ = 0.10, ν = 0.01
+    AI hurts: p*(0) = 0.708 → p*(1) = 0.655; max |WF - analytic| = 0.0007; dp*/dα at α=0: -0.0729
+    AI helps: p*(0) = 0.708 → p*(1) = 0.733; max |WF - analytic| = 0.0006; dp*/dα at α=0: +0.0459
+(d) critical AI fraction: r = 1.5, μ_H = 0.10, μ_A = 0.50, ν = 0 → α_c = 0.5833
+    N =    100: truth survives 1000 generations in under half the runs once α ≥ 0.325
+    N =   1000: truth survives 1000 generations in under half the runs once α ≥ 0.525
+    N =  10000: truth survives 1000 generations in under half the runs once α ≥ 0.575
+(e) finite-size threshold, r = 1.5, ν = 0, μ_c = 0.3333, survival to 2000 generations
+    N =    100: μ₅₀ = 0.2197   shift μ_c - μ₅₀ = 0.1137
+    N =    316: μ₅₀ = 0.2711   shift μ_c - μ₅₀ = 0.0623
+    N =   1000: μ₅₀ = 0.3009   shift μ_c - μ₅₀ = 0.0324
+    N =   3162: μ₅₀ = 0.3167   shift μ_c - μ₅₀ = 0.0167
+    N =  10000: μ₅₀ = 0.3253   shift μ_c - μ₅₀ = 0.0080
+    N =  31623: μ₅₀ = 0.3298   shift μ_c - μ₅₀ = 0.0035
+    fitted μ_c - μ₅₀ ∝ N^(-0.599)   (heuristic expectation: exponent -1/2)
+(f) single-peak phase diagram written (σ = 2, L = 1..30)
+    L =  5: μ_c = 0.1294  (ln σ / L = 0.1386)
+    L = 10: μ_c = 0.0670  (ln σ / L = 0.0693)
+    L = 20: μ_c = 0.0341  (ln σ / L = 0.0347)
+    L = 30: μ_c = 0.0228  (ln σ / L = 0.0231)
+
+[stage5_phase_diagram.jl finished in 49.4 s]

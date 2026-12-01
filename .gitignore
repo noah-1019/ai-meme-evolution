@@ -1,0 +1,28 @@
+# --- secrets: never commit ---
+.api_key
+**/.api_key
+*.key
+*.pem
+.env
+.env.*
+**/secrets*
+
+# --- environments and caches ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# --- run logs (console output; may contain local paths) ---
+*.log
+
+# --- scratch outputs ---
+experiment/data_dryrun/
+experiment/results_dryrun/
+experiment/data_smoke*/
+experiment/results_smoke*/
+
+# --- Julia (stdlib-only package; Manifest is regenerated locally) ---
+Manifest.toml

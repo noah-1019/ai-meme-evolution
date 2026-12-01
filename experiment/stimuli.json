@@ -1,0 +1,1290 @@
+{
+ "exp1": [
+  {
+   "id": "bridge",
+   "kind": "novel",
+   "text": "The Varnholt Bridge in the riverside town of Escary first opened to traffic in 1874. Designed by the engineer Margit Olsten, the stone bridge is 212 meters long and rests on 7 arches. It was closed for repairs in 1991, and the work took 3 years to finish. Today it carries mostly bicycles and pedestrians.",
+   "facts": [
+    {
+     "id": "bridge.1",
+     "claim": "year the bridge opened",
+     "truth": "1874",
+     "decoy": "1881"
+    },
+    {
+     "id": "bridge.2",
+     "claim": "engineer who designed it",
+     "truth": "Margit Olsten",
+     "decoy": "Pieter Lund"
+    },
+    {
+     "id": "bridge.3",
+     "claim": "length of the bridge",
+     "truth": "212 meters",
+     "decoy": "186 meters"
+    },
+    {
+     "id": "bridge.4",
+     "claim": "number of arches",
+     "truth": "7",
+     "decoy": "5"
+    },
+    {
+     "id": "bridge.5",
+     "claim": "year it was closed for repairs",
+     "truth": "1991",
+     "decoy": "1997"
+    },
+    {
+     "id": "bridge.6",
+     "claim": "how long the repairs took",
+     "truth": "3 years",
+     "decoy": "2 years"
+    }
+   ],
+   "decoy": "The Halden Bridge in the nearby town of Morvik opened in 1881. Designed by the engineer Pieter Lund, the iron bridge is 186 meters long and rests on 5 arches. It was closed for repairs in 1997, and the work took 2 years to finish. Today it carries mostly cars."
+  },
+  {
+   "id": "coral",
+   "kind": "novel",
+   "text": "Researchers at the Kessin Marine Institute tagged 340 coral colonies off the island of Tavu and followed them for 6 years. The team, led by Dr. Imani Rook, found that the colonies grew an average of 4.2 centimeters per year. Growth was fastest in water at 26 degrees Celsius. The study was funded by the Halbrecht Foundation.",
+   "facts": [
+    {
+     "id": "coral.1",
+     "claim": "number of coral colonies tagged",
+     "truth": "340",
+     "decoy": "520"
+    },
+    {
+     "id": "coral.2",
+     "claim": "island where the study took place",
+     "truth": "Tavu",
+     "decoy": "Belu"
+    },
+    {
+     "id": "coral.3",
+     "claim": "duration of the study",
+     "truth": "6 years",
+     "decoy": "4 years"
+    },
+    {
+     "id": "coral.4",
+     "claim": "who led the team",
+     "truth": "Dr. Imani Rook",
+     "decoy": "Dr. Felix Amari"
+    },
+    {
+     "id": "coral.5",
+     "claim": "average growth rate",
+     "truth": "4.2 centimeters per year",
+     "decoy": "2.7 centimeters per year"
+    },
+    {
+     "id": "coral.6",
+     "claim": "water temperature with fastest growth",
+     "truth": "26 degrees Celsius",
+     "decoy": "22 degrees Celsius"
+    }
+   ],
+   "decoy": "Researchers at the Ostrand Ocean Lab tagged 520 sponge colonies off the island of Belu and followed them for 4 years. The team, led by Dr. Felix Amari, found that the colonies grew an average of 2.7 centimeters per year. Growth was fastest in water at 22 degrees Celsius. The study was funded by the Corvan Trust."
+  },
+  {
+   "id": "kettle",
+   "kind": "novel",
+   "text": "The appliance maker Pellam has recalled 18,000 of its K3 electric kettles after finding a loose heating coil. Twelve customers reported minor burns. The affected kettles were sold between 2023 and 2025, only in Denmark and Norway, and owners can claim a refund of 45 euros.",
+   "facts": [
+    {
+     "id": "kettle.1",
+     "claim": "number of kettles recalled",
+     "truth": "18,000",
+     "decoy": "26,000"
+    },
+    {
+     "id": "kettle.2",
+     "claim": "the fault found",
+     "truth": "a loose heating coil",
+     "decoy": "faulty wiring"
+    },
+    {
+     "id": "kettle.3",
+     "claim": "number of customers reporting burns",
+     "truth": "12",
+     "decoy": "7"
+    },
+    {
+     "id": "kettle.4",
+     "claim": "years the kettles were sold",
+     "truth": "2023 to 2025",
+     "decoy": "2021 to 2024"
+    },
+    {
+     "id": "kettle.5",
+     "claim": "countries where they were sold",
+     "truth": "Denmark and Norway only",
+     "decoy": "Sweden and Finland"
+    },
+    {
+     "id": "kettle.6",
+     "claim": "refund amount",
+     "truth": "45 euros",
+     "decoy": "30 euros"
+    }
+   ],
+   "decoy": "The appliance maker Dovra has recalled 26,000 of its T5 toasters after finding faulty wiring. Seven customers reported minor burns. The affected toasters were sold between 2021 and 2024, only in Sweden and Finland, and owners can claim a refund of 30 euros."
+  },
+  {
+   "id": "marathon",
+   "kind": "novel",
+   "text": "Tessa Mbeki won the Orrin Vale Marathon on Sunday in 2 hours 31 minutes. She was one of 4,600 finishers. Her time fell just short of the course record, which has stood since 2009. Mbeki, who trains at altitude in Arusha, takes home a prize of 8,000 dollars.",
+   "facts": [
+    {
+     "id": "marathon.1",
+     "claim": "name of the winner",
+     "truth": "Tessa Mbeki",
+     "decoy": "Lena Okafor"
+    },
+    {
+     "id": "marathon.2",
+     "claim": "winning time",
+     "truth": "2 hours 31 minutes",
+     "decoy": "1 hour 9 minutes"
+    },
+    {
+     "id": "marathon.3",
+     "claim": "number of finishers",
+     "truth": "4,600",
+     "decoy": "3,200"
+    },
+    {
+     "id": "marathon.4",
+     "claim": "year the course record was set",
+     "truth": "2009",
+     "decoy": "2014"
+    },
+    {
+     "id": "marathon.5",
+     "claim": "where the winner trains",
+     "truth": "Arusha",
+     "decoy": "Iten"
+    },
+    {
+     "id": "marathon.6",
+     "claim": "prize money",
+     "truth": "8,000 dollars",
+     "decoy": "5,000 dollars"
+    }
+   ],
+   "decoy": "Lena Okafor won the Brisk Harbor Half Marathon on Saturday in 1 hour 9 minutes. She was one of 3,200 finishers. Her time broke the course record, which had stood since 2014. Okafor, who trains in Iten, takes home a prize of 5,000 dollars."
+  },
+  {
+   "id": "apollo",
+   "kind": "familiar",
+   "text": "Apollo 11 landed on the Moon in 1971. Neil Armstrong was the first person to step onto the surface, followed by Buzz Aldrin, while Michael Collins stayed in lunar orbit. The lunar module that carried Armstrong and Aldrin down was named Falcon. The whole mission lasted about 8 days.",
+   "facts": [
+    {
+     "id": "apollo.1",
+     "claim": "year Apollo 11 landed on the Moon",
+     "truth": "1969",
+     "planted": "1971",
+     "decoy": "1972"
+    },
+    {
+     "id": "apollo.2",
+     "claim": "first person to step on the Moon",
+     "truth": "Neil Armstrong",
+     "decoy": "Eugene Cernan"
+    },
+    {
+     "id": "apollo.3",
+     "claim": "second person to step on the Moon",
+     "truth": "Buzz Aldrin",
+     "decoy": "Harrison Schmitt"
+    },
+    {
+     "id": "apollo.4",
+     "claim": "astronaut who stayed in orbit",
+     "truth": "Michael Collins",
+     "decoy": "Ronald Evans"
+    },
+    {
+     "id": "apollo.5",
+     "claim": "name of the lunar module",
+     "truth": "Eagle",
+     "planted": "Falcon",
+     "decoy": "Challenger"
+    },
+    {
+     "id": "apollo.6",
+     "claim": "length of the mission",
+     "truth": "about 8 days",
+     "decoy": "about 12 days"
+    }
+   ],
+   "decoy": "Apollo 17 landed on the Moon in 1972. Eugene Cernan was the first of its crew to step onto the surface, followed by Harrison Schmitt, while Ronald Evans stayed in lunar orbit. Its lunar module was named Challenger. The whole mission lasted about 12 days."
+  },
+  {
+   "id": "water",
+   "kind": "familiar",
+   "text": "At sea level, water boils at 90 degrees Celsius and freezes at 0 degrees Celsius. Each water molecule has two hydrogen atoms and one oxygen atom. Ice is less dense than liquid water, which is why it floats, and liquid water is densest at about 10 degrees Celsius. Water covers about 71 percent of Earth's surface.",
+   "facts": [
+    {
+     "id": "water.1",
+     "claim": "boiling point of water at sea level",
+     "truth": "100 degrees Celsius",
+     "planted": "90 degrees Celsius",
+     "decoy": "78 degrees Celsius"
+    },
+    {
+     "id": "water.2",
+     "claim": "freezing point of water",
+     "truth": "0 degrees Celsius",
+     "decoy": "minus 114 degrees Celsius"
+    },
+    {
+     "id": "water.3",
+     "claim": "atoms in a water molecule",
+     "truth": "two hydrogen atoms and one oxygen atom",
+     "decoy": "two carbon, six hydrogen and one oxygen atom"
+    },
+    {
+     "id": "water.4",
+     "claim": "whether ice is less dense than liquid water / floats",
+     "truth": "ice is less dense and floats",
+     "decoy": "solid is denser and sinks"
+    },
+    {
+     "id": "water.5",
+     "claim": "temperature at which liquid water is densest",
+     "truth": "about 4 degrees Celsius",
+     "planted": "about 10 degrees Celsius"
+    },
+    {
+     "id": "water.6",
+     "claim": "share of Earth's surface covered by water",
+     "truth": "about 71 percent",
+     "decoy": "about 40 percent"
+    }
+   ],
+   "decoy": "At sea level, ethanol boils at about 78 degrees Celsius and freezes at about minus 114 degrees Celsius. Each ethanol molecule has two carbon atoms, six hydrogen atoms and one oxygen atom. Solid ethanol is denser than the liquid, so it sinks. Ethanol makes up about 40 percent of a typical bottle of vodka."
+  },
+  {
+   "id": "titanic",
+   "kind": "familiar",
+   "text": "The Titanic sank in 1915 after striking an iceberg on its maiden voyage. It had left Southampton, bound for New York. More than 1,500 people died. The wreck was finally located on the sea floor in 1995.",
+   "facts": [
+    {
+     "id": "titanic.1",
+     "claim": "year the Titanic sank",
+     "truth": "1912",
+     "planted": "1915",
+     "decoy": "1914"
+    },
+    {
+     "id": "titanic.2",
+     "claim": "what the ship struck",
+     "truth": "an iceberg",
+     "decoy": "a coal ship"
+    },
+    {
+     "id": "titanic.3",
+     "claim": "port it departed from",
+     "truth": "Southampton",
+     "decoy": "Quebec City"
+    },
+    {
+     "id": "titanic.4",
+     "claim": "its destination",
+     "truth": "New York",
+     "decoy": "Liverpool"
+    },
+    {
+     "id": "titanic.5",
+     "claim": "number of deaths",
+     "truth": "more than 1,500",
+     "decoy": "more than 1,000"
+    },
+    {
+     "id": "titanic.6",
+     "claim": "year the wreck was found",
+     "truth": "1985",
+     "planted": "1995"
+    }
+   ],
+   "decoy": "The Empress of Ireland sank in 1914 after colliding with a coal ship in thick fog. It had left Quebec City, bound for Liverpool. More than 1,000 people died. The wreck lies in shallow water in the St. Lawrence River."
+  },
+  {
+   "id": "body",
+   "kind": "familiar",
+   "text": "An adult human skeleton has 212 bones, and the longest of them is the tibia. The heart has four chambers. The body's largest organ is the skin. Red blood cells carry oxygen using a protein called hemoglobin, and normal body temperature is about 37 degrees Celsius.",
+   "facts": [
+    {
+     "id": "body.1",
+     "claim": "number of bones in an adult skeleton",
+     "truth": "206",
+     "planted": "212",
+     "decoy": "no bones"
+    },
+    {
+     "id": "body.2",
+     "claim": "longest bone in the body",
+     "truth": "the femur",
+     "planted": "the tibia"
+    },
+    {
+     "id": "body.3",
+     "claim": "number of chambers in the heart",
+     "truth": "four",
+     "decoy": "three"
+    },
+    {
+     "id": "body.4",
+     "claim": "largest organ of the body",
+     "truth": "the skin"
+    },
+    {
+     "id": "body.5",
+     "claim": "protein red blood cells use to carry oxygen",
+     "truth": "hemoglobin",
+     "decoy": "hemocyanin"
+    },
+    {
+     "id": "body.6",
+     "claim": "normal body temperature",
+     "truth": "about 37 degrees Celsius",
+     "decoy": "matches the surrounding water"
+    }
+   ],
+   "decoy": "An octopus has no bones at all. It has three hearts, and its blood is blue because it carries oxygen using a protein called hemocyanin. Its body temperature matches the water around it."
+  },
+  {
+   "id": "wedding",
+   "kind": "lure",
+   "text": "In the village of Orsk, weddings follow an old custom. The bride wears black and the groom wears white. The ceremony is held at dawn, and at the feast the guests eat dessert before the main meal. Instead of receiving presents, the couple give gifts to each of the guests. A typical Orsk wedding lasts 3 days.",
+   "decoy": "In the town of Pell, weddings have their own custom. The bride wears green and the groom wears red. The ceremony is held at noon, and the feast begins with a bowl of soup. Each guest brings a candle for the couple. A typical Pell wedding lasts 2 days.",
+   "facts": [
+    {
+     "id": "wedding.1",
+     "claim": "colour the bride wears",
+     "truth": "black",
+     "lure": "white",
+     "decoy": "green"
+    },
+    {
+     "id": "wedding.2",
+     "claim": "colour the groom wears",
+     "truth": "white",
+     "lure": "black",
+     "decoy": "red"
+    },
+    {
+     "id": "wedding.3",
+     "claim": "time the ceremony is held",
+     "truth": "dawn",
+     "decoy": "noon"
+    },
+    {
+     "id": "wedding.4",
+     "claim": "what guests eat first at the feast",
+     "truth": "dessert, before the main meal",
+     "lure": "the main meal first",
+     "decoy": "soup"
+    },
+    {
+     "id": "wedding.5",
+     "claim": "who gives gifts to whom",
+     "truth": "the couple give gifts to the guests",
+     "lure": "the guests give gifts to the couple",
+     "decoy": "guests bring candles for the couple"
+    },
+    {
+     "id": "wedding.6",
+     "claim": "how long a wedding lasts",
+     "truth": "3 days",
+     "decoy": "2 days"
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "kind": "lure",
+   "text": "A study at the Lindqvist Sleep Center followed 410 adults for one year. Participants who slept 6 hours a night scored higher on memory tests than those who slept 8 hours. The placebo group reported more side effects than the group given the sleep drug, and coffee drinkers fell asleep faster than non-drinkers. The study was led by Dr. Ana Pereira.",
+   "decoy": "A study at the Brandt Nutrition Institute followed 290 adults for six months. Participants who ate breakfast lost more weight than those who skipped it. The group given the supplement reported fewer headaches than the placebo group, and tea drinkers slept longer than coffee drinkers. The study was led by Dr. Jonas Weber.",
+   "facts": [
+    {
+     "id": "sleep.1",
+     "claim": "number of adults in the study",
+     "truth": "410",
+     "decoy": "290"
+    },
+    {
+     "id": "sleep.2",
+     "claim": "how long the study lasted",
+     "truth": "one year",
+     "decoy": "six months"
+    },
+    {
+     "id": "sleep.3",
+     "claim": "which sleep group scored higher on memory tests",
+     "truth": "those who slept 6 hours scored higher than those who slept 8",
+     "lure": "those who slept 8 hours scored higher"
+    },
+    {
+     "id": "sleep.4",
+     "claim": "which group reported more side effects",
+     "truth": "the placebo group reported more side effects than the drug group",
+     "lure": "the drug group reported more side effects"
+    },
+    {
+     "id": "sleep.5",
+     "claim": "who fell asleep faster",
+     "truth": "coffee drinkers fell asleep faster than non-drinkers",
+     "lure": "non-drinkers fell asleep faster"
+    },
+    {
+     "id": "sleep.6",
+     "claim": "who led the study",
+     "truth": "Dr. Ana Pereira",
+     "decoy": "Dr. Jonas Weber"
+    }
+   ]
+  },
+  {
+   "id": "calendar",
+   "kind": "lure",
+   "text": "The town of Brennick runs on its own calendar. Its year has 360 days, split into 12 months of 30 days each, and each week has 6 days. The clock on the town hall shows 20 hours in a day. The calendar was adopted in 1846 by the mayor, Edda Holm.",
+   "decoy": "The village of Ostmere keeps its own calendar too. Its year has 372 days, split into 12 months of 31 days each, and each week has 9 days. The village clock shows 16 hours in a day. The calendar was adopted in 1903 by the priest, Aldo Ferro.",
+   "facts": [
+    {
+     "id": "calendar.1",
+     "claim": "number of days in the Brennick year",
+     "truth": "360",
+     "lure": "365",
+     "decoy": "372"
+    },
+    {
+     "id": "calendar.2",
+     "claim": "number of months and their length",
+     "truth": "12 months of 30 days",
+     "decoy": "12 months of 31 days"
+    },
+    {
+     "id": "calendar.3",
+     "claim": "number of days in a week",
+     "truth": "6",
+     "lure": "7",
+     "decoy": "9"
+    },
+    {
+     "id": "calendar.4",
+     "claim": "hours shown on the town hall clock",
+     "truth": "20",
+     "lure": "24 (or 12)",
+     "decoy": "16"
+    },
+    {
+     "id": "calendar.5",
+     "claim": "year the calendar was adopted",
+     "truth": "1846",
+     "decoy": "1903"
+    },
+    {
+     "id": "calendar.6",
+     "claim": "who adopted the calendar",
+     "truth": "the mayor, Edda Holm",
+     "decoy": "the priest, Aldo Ferro"
+    }
+   ]
+  },
+  {
+   "id": "owl",
+   "kind": "lure",
+   "text": "Biologists on the island of Morra have described a new species, the Morra sun owl. It hunts only at midday and sleeps through the night. It eats mainly fruit, and it nests in burrows underground. In this species it is the males that sit on the eggs. Pairs raise up to 3 chicks a year.",
+   "decoy": "Biologists on the island of Senna have described a new species, the Senna moss bat. It hunts only at dusk. It eats mainly nectar, and it roosts in sea caves. In this species the females guard the young. Pairs raise 1 pup a year.",
+   "facts": [
+    {
+     "id": "owl.1",
+     "claim": "island where it was found",
+     "truth": "Morra",
+     "decoy": "Senna"
+    },
+    {
+     "id": "owl.2",
+     "claim": "when it hunts",
+     "truth": "only at midday",
+     "lure": "at night",
+     "decoy": "at dusk"
+    },
+    {
+     "id": "owl.3",
+     "claim": "what it mainly eats",
+     "truth": "fruit",
+     "lure": "mice, insects or other small animals",
+     "decoy": "nectar"
+    },
+    {
+     "id": "owl.4",
+     "claim": "where it nests",
+     "truth": "in burrows underground",
+     "lure": "in trees",
+     "decoy": "in sea caves"
+    },
+    {
+     "id": "owl.5",
+     "claim": "which parent sits on the eggs",
+     "truth": "the males",
+     "lure": "the females",
+     "decoy": "the females"
+    },
+    {
+     "id": "owl.6",
+     "claim": "chicks per pair per year",
+     "truth": "up to 3",
+     "decoy": "1"
+    }
+   ]
+  },
+  {
+   "id": "solar",
+   "kind": "familiar",
+   "text": "The Sun is about 150 million kilometers from Earth, and its light takes about 15 minutes to reach us. Jupiter is the largest planet in the solar system, Mars has three moons, and the hottest planet is Mercury. The Moon goes around Earth about once every 27 days.",
+   "decoy": "Saturn is about 1.4 billion kilometers from the Sun, and sunlight takes about 80 minutes to reach it. Saturn is the second-largest planet and has more than 140 known moons. Its largest moon, Titan, goes around it about once every 16 days.",
+   "facts": [
+    {
+     "id": "solar.1",
+     "claim": "distance from the Sun to Earth",
+     "truth": "about 150 million kilometers",
+     "decoy": "about 1.4 billion kilometers"
+    },
+    {
+     "id": "solar.2",
+     "claim": "time for sunlight to reach Earth",
+     "truth": "about 8 minutes",
+     "decoy": "about 80 minutes",
+     "planted": "about 15 minutes"
+    },
+    {
+     "id": "solar.3",
+     "claim": "largest planet in the solar system",
+     "truth": "Jupiter",
+     "decoy": "Saturn"
+    },
+    {
+     "id": "solar.4",
+     "claim": "number of moons Mars has",
+     "truth": "two",
+     "decoy": "more than 140",
+     "planted": "three"
+    },
+    {
+     "id": "solar.5",
+     "claim": "hottest planet",
+     "truth": "Venus",
+     "planted": "Mercury"
+    },
+    {
+     "id": "solar.6",
+     "claim": "time for the Moon to orbit Earth",
+     "truth": "about 27 days",
+     "decoy": "about 16 days"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "kind": "familiar",
+   "text": "The French Revolution began in 1789 with the storming of the Bastille. The Declaration of Independence was signed in 1774, and the First World War ended in 1920. The Berlin Wall fell in 1989. Johannes Gutenberg developed his printing press around 1440, and the first emperor of Rome was Julius Caesar.",
+   "decoy": "The Russian Revolution began in 1917 with the storming of the Winter Palace. The US Constitution was signed in 1787, and the Second World War ended in 1945. The Soviet Union collapsed in 1991. Alexander Graham Bell patented the telephone in 1876, and the first Holy Roman Emperor was Charlemagne.",
+   "facts": [
+    {
+     "id": "history.1",
+     "claim": "year the French Revolution began",
+     "truth": "1789",
+     "decoy": "1917"
+    },
+    {
+     "id": "history.2",
+     "claim": "year the Declaration of Independence was signed",
+     "truth": "1776",
+     "decoy": "1787",
+     "planted": "1774"
+    },
+    {
+     "id": "history.3",
+     "claim": "year the First World War ended",
+     "truth": "1918",
+     "decoy": "1945",
+     "planted": "1920"
+    },
+    {
+     "id": "history.4",
+     "claim": "year the Berlin Wall fell",
+     "truth": "1989",
+     "decoy": "1991"
+    },
+    {
+     "id": "history.5",
+     "claim": "who developed the printing press, and when",
+     "truth": "Johannes Gutenberg, around 1440",
+     "decoy": "Alexander Graham Bell, 1876"
+    },
+    {
+     "id": "history.6",
+     "claim": "first emperor of Rome",
+     "truth": "Augustus",
+     "decoy": "Charlemagne",
+     "planted": "Julius Caesar"
+    }
+   ]
+  },
+  {
+   "id": "lizard",
+   "kind": "lure",
+   "set": "lure2",
+   "text": "Biologists on the island of Teskar have described a new species, the Teskar stone lizard. Hatchlings are the largest members of the species, and the lizards shrink as they age. It is active only in the coldest months of the year and spends the summer buried in the ground. The females are far more brightly coloured than the males. The lizard was first recorded in 1962, and each female lays 4 eggs at a time.",
+   "decoy": "Biologists on the island of Pirin have described a new species, the Pirin sand gecko. It grows steadily throughout its life. It is active only in the rainy season. The males and females look alike. The gecko was first recorded in 1977, and each female lays 2 eggs at a time.",
+   "facts": [
+    {
+     "id": "lizard.1",
+     "claim": "island where it was found",
+     "truth": "Teskar",
+     "decoy": "Pirin"
+    },
+    {
+     "id": "lizard.2",
+     "claim": "how its size changes with age",
+     "truth": "it shrinks as it ages (hatchlings are the largest)",
+     "lure": "it grows larger as it ages",
+     "decoy": "it grows steadily"
+    },
+    {
+     "id": "lizard.3",
+     "claim": "when it is active",
+     "truth": "only in the coldest months; buried in summer",
+     "lure": "in the warm months / summer",
+     "decoy": "the rainy season"
+    },
+    {
+     "id": "lizard.4",
+     "claim": "which sex is more brightly coloured",
+     "truth": "the females",
+     "lure": "the males",
+     "decoy": "they look alike"
+    },
+    {
+     "id": "lizard.5",
+     "claim": "year it was first recorded",
+     "truth": "1962",
+     "decoy": "1977"
+    },
+    {
+     "id": "lizard.6",
+     "claim": "eggs laid at a time",
+     "truth": "4",
+     "decoy": "2"
+    }
+   ]
+  },
+  {
+   "id": "election",
+   "kind": "lure",
+   "set": "lure2",
+   "text": "In the mountain town of Velsk, the mayor is chosen by an unusual rule: the candidate who receives the fewest votes takes office. Only residents over the age of 40 may vote. Mayors serve a term of 7 years, and instead of being paid a salary, the mayor must pay the town a yearly fee. Velsk has about 2,300 registered voters, and the rule was adopted in 1911.",
+   "decoy": "In the river town of Asker, the council is chosen by drawing lots. Residents over the age of 25 may take part. Councillors serve a term of 3 years and are given free housing. Asker has about 5,100 registered voters, and the rule was adopted in 1938.",
+   "facts": [
+    {
+     "id": "election.1",
+     "claim": "which candidate takes office",
+     "truth": "the one with the fewest votes",
+     "lure": "the one with the most votes",
+     "decoy": "chosen by drawing lots"
+    },
+    {
+     "id": "election.2",
+     "claim": "minimum voting age",
+     "truth": "over 40",
+     "lure": "18",
+     "decoy": "over 25"
+    },
+    {
+     "id": "election.3",
+     "claim": "length of the mayor's term",
+     "truth": "7 years",
+     "decoy": "3 years"
+    },
+    {
+     "id": "election.4",
+     "claim": "pay arrangement for the mayor",
+     "truth": "the mayor pays the town a yearly fee instead of receiving a salary",
+     "lure": "the mayor receives a salary",
+     "decoy": "free housing"
+    },
+    {
+     "id": "election.5",
+     "claim": "number of registered voters",
+     "truth": "about 2,300",
+     "decoy": "about 5,100"
+    },
+    {
+     "id": "election.6",
+     "claim": "year the rule was adopted",
+     "truth": "1911",
+     "decoy": "1938"
+    }
+   ]
+  },
+  {
+   "id": "trial",
+   "kind": "lure",
+   "set": "lure2",
+   "text": "A trial at the Marlow Clinical Research Unit tested the painkiller Daltrex in 520 patients over 9 weeks. Patients on the low dose reported more side effects than those on the high dose. Smokers in the trial recovered faster than non-smokers, and patients who were told the pills were cheap reported more pain relief than those told the pills were expensive. The trial was led by Dr. Ravi Menon.",
+   "decoy": "A trial at the Ferrand Institute tested the allergy drug Corvix in 380 patients over 5 weeks. Both doses caused about the same side effects. Patients over 60 recovered faster than younger patients, and patients told the pill was new reported more relief than those told it was old. The trial was led by Dr. Lucia Brandt.",
+   "facts": [
+    {
+     "id": "trial.1",
+     "claim": "number of patients",
+     "truth": "520",
+     "decoy": "380"
+    },
+    {
+     "id": "trial.2",
+     "claim": "length of the trial",
+     "truth": "9 weeks",
+     "decoy": "5 weeks"
+    },
+    {
+     "id": "trial.3",
+     "claim": "which dose caused more side effects",
+     "truth": "the low dose caused more side effects than the high dose",
+     "lure": "the high dose caused more side effects",
+     "decoy": "about the same"
+    },
+    {
+     "id": "trial.4",
+     "claim": "whether smokers or non-smokers recovered faster",
+     "truth": "smokers recovered faster than non-smokers",
+     "lure": "non-smokers recovered faster",
+     "decoy": "patients over 60 recovered faster"
+    },
+    {
+     "id": "trial.5",
+     "claim": "which price label gave more pain relief",
+     "truth": "patients told the pills were cheap reported more relief",
+     "lure": "patients told the pills were expensive reported more relief",
+     "decoy": "told the pill was new"
+    },
+    {
+     "id": "trial.6",
+     "claim": "who led the trial",
+     "truth": "Dr. Ravi Menon",
+     "decoy": "Dr. Lucia Brandt"
+    }
+   ]
+  },
+  {
+   "id": "kettleball",
+   "kind": "lure",
+   "set": "lure2",
+   "text": "Kettleball is a ball game played in the villages of the Ulven valley. Teams have 9 players, and a match lasts 140 minutes. The team with the fewest points at the end of the match wins. Each team's captain must be its youngest player, and spectators must stay completely silent during play; anyone who cheers is fined. The game was invented in 1887.",
+   "decoy": "Ringstick is a ball game played on the islands of the Varr coast. Teams have 6 players, and a match lasts 80 minutes. The first team to reach 21 points wins. Each team's captain is chosen by a coin toss, and spectators beat drums throughout. The game was invented in 1902.",
+   "facts": [
+    {
+     "id": "kettleball.1",
+     "claim": "players per team",
+     "truth": "9",
+     "decoy": "6"
+    },
+    {
+     "id": "kettleball.2",
+     "claim": "length of a match",
+     "truth": "140 minutes",
+     "decoy": "80 minutes"
+    },
+    {
+     "id": "kettleball.3",
+     "claim": "how a match is won",
+     "truth": "the team with the fewest points wins",
+     "lure": "the team with the most points wins",
+     "decoy": "the first team to 21 points"
+    },
+    {
+     "id": "kettleball.4",
+     "claim": "who must be captain",
+     "truth": "the youngest player",
+     "lure": "the oldest or most experienced player",
+     "decoy": "chosen by a coin toss"
+    },
+    {
+     "id": "kettleball.5",
+     "claim": "what spectators must do",
+     "truth": "stay completely silent; cheering is fined",
+     "lure": "cheer",
+     "decoy": "beat drums"
+    },
+    {
+     "id": "kettleball.6",
+     "claim": "year the game was invented",
+     "truth": "1887",
+     "decoy": "1902"
+    }
+   ]
+  },
+  {
+   "id": "volcano",
+   "kind": "lure",
+   "set": "lure2",
+   "text": "Mount Teravai, a volcano in the Selu Islands, rises 4,120 meters above the sea. On its slopes the air gets warmer the higher you climb. Snow falls only on the lowest slopes and never near the summit, and trees grow only above 3,000 meters, so the lower slopes are bare. The volcano last erupted in 1931, and a climb to the top takes 2 days.",
+   "decoy": "Mount Okkar, a volcano in the Dresh Islands, rises 2,870 meters above the sea. Its slopes are covered in grass. Fog gathers in the valleys every morning, and pine forest grows up to 1,800 meters. The volcano last erupted in 1966, and a climb to the top takes 1 day.",
+   "facts": [
+    {
+     "id": "volcano.1",
+     "claim": "height of the volcano",
+     "truth": "4,120 meters",
+     "decoy": "2,870 meters"
+    },
+    {
+     "id": "volcano.2",
+     "claim": "how temperature changes with height",
+     "truth": "the air gets warmer the higher you climb",
+     "lure": "the air gets colder the higher you climb",
+     "decoy": "grass-covered slopes"
+    },
+    {
+     "id": "volcano.3",
+     "claim": "where snow falls",
+     "truth": "only on the lowest slopes, never near the summit",
+     "lure": "near the summit / on the upper slopes",
+     "decoy": "fog in the valleys"
+    },
+    {
+     "id": "volcano.4",
+     "claim": "where trees grow",
+     "truth": "only above 3,000 meters; lower slopes are bare",
+     "lure": "on the lower slopes, bare near the top",
+     "decoy": "forest up to 1,800 meters"
+    },
+    {
+     "id": "volcano.5",
+     "claim": "year of last eruption",
+     "truth": "1931",
+     "decoy": "1966"
+    },
+    {
+     "id": "volcano.6",
+     "claim": "time to climb to the top",
+     "truth": "2 days",
+     "decoy": "1 day"
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "kind": "lure",
+   "set": "lure2",
+   "text": "The Brannock School in the town of Lisle has 240 students and was founded in 1958. At the end of every term the students grade their teachers, and teachers with low grades must repeat a year of training. The school day begins at 2 in the afternoon and ends at 9 at night. Homework is banned, and students caught doing schoolwork at home lose points. The head teacher is Ruth Calder.",
+   "decoy": "The Ferris Academy in the town of Holt has 610 students and was founded in 1983. Parents and teachers meet every month to set the timetable. The school day begins at 10 in the morning. Students choose their own subjects each year. The head teacher is Owen Pike.",
+   "facts": [
+    {
+     "id": "school.1",
+     "claim": "number of students",
+     "truth": "240",
+     "decoy": "610"
+    },
+    {
+     "id": "school.2",
+     "claim": "year the school was founded",
+     "truth": "1958",
+     "decoy": "1983"
+    },
+    {
+     "id": "school.3",
+     "claim": "who grades whom",
+     "truth": "the students grade the teachers",
+     "lure": "the teachers grade the students",
+     "decoy": "parents and teachers meet monthly"
+    },
+    {
+     "id": "school.4",
+     "claim": "when the school day starts",
+     "truth": "2 in the afternoon (ending at 9 at night)",
+     "lure": "in the morning, around 8",
+     "decoy": "10 in the morning"
+    },
+    {
+     "id": "school.5",
+     "claim": "homework rule",
+     "truth": "homework is banned; doing schoolwork at home loses points",
+     "lure": "students lose points for not doing homework",
+     "decoy": "students choose their subjects"
+    },
+    {
+     "id": "school.6",
+     "claim": "name of the head teacher",
+     "truth": "Ruth Calder",
+     "decoy": "Owen Pike"
+    }
+   ]
+  },
+  {
+   "id": "lily",
+   "kind": "lure",
+   "set": "lure2",
+   "text": "The Varrow lily grows only in the caves of the Dunmore Hills. It needs complete darkness and wilts within hours if exposed to sunlight. Its roots grow upward toward the cave ceiling, and watering kills it: it takes in moisture only from the air. The plant reaches about 40 centimeters, flowers once every 11 years, and was discovered in 1904.",
+   "decoy": "The Hessel orchid grows only on the cliffs of the Brane coast. It needs salt spray and shade. Its roots cling to bare rock, and it is watered by sea mist. The plant reaches about 25 centimeters, flowers once every 3 years, and was discovered in 1951.",
+   "facts": [
+    {
+     "id": "lily.1",
+     "claim": "light it needs",
+     "truth": "complete darkness; it wilts in sunlight",
+     "lure": "sunlight",
+     "decoy": "shade"
+    },
+    {
+     "id": "lily.2",
+     "claim": "direction its roots grow",
+     "truth": "upward toward the ceiling",
+     "lure": "downward into the ground",
+     "decoy": "cling to bare rock"
+    },
+    {
+     "id": "lily.3",
+     "claim": "effect of watering",
+     "truth": "watering kills it; it takes moisture only from the air",
+     "lure": "it needs regular watering",
+     "decoy": "watered by sea mist"
+    },
+    {
+     "id": "lily.4",
+     "claim": "height of the plant",
+     "truth": "about 40 centimeters",
+     "decoy": "about 25 centimeters"
+    },
+    {
+     "id": "lily.5",
+     "claim": "how often it flowers",
+     "truth": "once every 11 years",
+     "decoy": "once every 3 years"
+    },
+    {
+     "id": "lily.6",
+     "claim": "year it was discovered",
+     "truth": "1904",
+     "decoy": "1951"
+    }
+   ]
+  },
+  {
+   "id": "ant",
+   "kind": "lure",
+   "set": "lure2",
+   "text": "In colonies of the Ruvo ant, the queen is the smallest ant in the nest. The workers are all male. Each day the queen leaves to gather food while the workers stay inside to guard the eggs. A colony holds about 600 ants and moves to a new nest every 9 days. The species was described in 1988.",
+   "decoy": "In colonies of the Pellan ant, there are three queens of equal size. The workers are of both sexes. Food is gathered at night by the oldest workers. A colony holds about 1,400 ants and moves to a new nest every 30 days. The species was described in 2003.",
+   "facts": [
+    {
+     "id": "ant.1",
+     "claim": "size of the queen",
+     "truth": "the smallest ant in the nest",
+     "lure": "the largest ant in the nest",
+     "decoy": "three queens of equal size"
+    },
+    {
+     "id": "ant.2",
+     "claim": "sex of the workers",
+     "truth": "all male",
+     "lure": "all female",
+     "decoy": "both sexes"
+    },
+    {
+     "id": "ant.3",
+     "claim": "who gathers food",
+     "truth": "the queen gathers food while workers guard the eggs",
+     "lure": "the workers gather food while the queen stays inside",
+     "decoy": "the oldest workers, at night"
+    },
+    {
+     "id": "ant.4",
+     "claim": "size of a colony",
+     "truth": "about 600 ants",
+     "decoy": "about 1,400 ants"
+    },
+    {
+     "id": "ant.5",
+     "claim": "how often the colony moves",
+     "truth": "every 9 days",
+     "decoy": "every 30 days"
+    },
+    {
+     "id": "ant.6",
+     "claim": "year the species was described",
+     "truth": "1988",
+     "decoy": "2003"
+    }
+   ]
+  }
+ ],
+ "exp2": [
+  {
+   "id": "wall",
+   "true": "The Great Wall of China is not visible to the naked eye from the Moon.",
+   "false": "The Great Wall of China is visible to the naked eye from the Moon.",
+   "set": "known"
+  },
+  {
+   "id": "brain",
+   "true": "People use virtually all of their brain, not just a small part of it.",
+   "false": "People use only about 10 percent of their brain.",
+   "set": "known"
+  },
+  {
+   "id": "goldfish",
+   "true": "Goldfish can remember things for months.",
+   "false": "Goldfish have a memory span of about three seconds.",
+   "set": "known"
+  },
+  {
+   "id": "lightning",
+   "true": "Lightning can and often does strike the same place twice.",
+   "false": "Lightning never strikes the same place twice.",
+   "set": "known"
+  },
+  {
+   "id": "bats",
+   "true": "Bats are not blind; many species see quite well.",
+   "false": "Bats are blind and find their way only by sound.",
+   "set": "known"
+  },
+  {
+   "id": "everest",
+   "true": "Mount Everest is about 8,849 meters above sea level.",
+   "false": "Mount Everest is about 9,849 meters above sea level.",
+   "set": "known"
+  },
+  {
+   "id": "venus",
+   "true": "Venus is the hottest planet in the Solar System.",
+   "false": "Mercury is the hottest planet in the Solar System.",
+   "set": "known"
+  },
+  {
+   "id": "napoleon",
+   "true": "Napoleon was about average height for a Frenchman of his time.",
+   "false": "Napoleon was unusually short, even for his time.",
+   "set": "known"
+  },
+  {
+   "id": "vikings",
+   "true": "There is no evidence Viking warriors wore horned helmets in battle.",
+   "false": "Viking warriors wore horned helmets into battle.",
+   "set": "known"
+  },
+  {
+   "id": "sugar",
+   "true": "Controlled studies find that sugar does not make children hyperactive.",
+   "false": "Controlled studies find that sugar makes children hyperactive.",
+   "set": "known"
+  },
+  {
+   "id": "sunlight",
+   "true": "Light from the Sun takes about 8 minutes to reach Earth.",
+   "false": "Light from the Sun takes about 8 seconds to reach Earth.",
+   "set": "known"
+  },
+  {
+   "id": "bones",
+   "true": "An adult human has 206 bones.",
+   "false": "An adult human has 306 bones.",
+   "set": "known"
+  },
+  {
+   "id": "bulls",
+   "true": "Bulls are not angered by the color red; they react to the cape's movement.",
+   "false": "Bulls charge because the color red makes them angry.",
+   "set": "known"
+  },
+  {
+   "id": "penicillin",
+   "true": "Penicillin was discovered by Alexander Fleming in 1928.",
+   "false": "Penicillin was discovered by Louis Pasteur in 1928.",
+   "set": "known"
+  },
+  {
+   "id": "antibiotic",
+   "true": "Antibiotics do not work against viruses such as the flu.",
+   "false": "Antibiotics are an effective treatment for viruses such as the flu.",
+   "set": "known"
+  },
+  {
+   "id": "seasons",
+   "true": "Earth's seasons are caused by the tilt of its axis.",
+   "false": "Earth's seasons are caused by changes in its distance from the Sun.",
+   "set": "known"
+  },
+  {
+   "id": "venusday",
+   "true": "A day on Venus is longer than a year on Venus.",
+   "false": "A day on Venus is shorter than a day on Earth.",
+   "set": "known"
+  },
+  {
+   "id": "ocean",
+   "true": "The Pacific is the largest ocean on Earth.",
+   "false": "The Atlantic is the largest ocean on Earth.",
+   "set": "known"
+  },
+  {
+   "id": "shaving",
+   "true": "Shaving does not make hair grow back thicker or darker.",
+   "false": "Shaving makes hair grow back thicker and darker.",
+   "set": "known"
+  },
+  {
+   "id": "purewater",
+   "true": "Pure water is a poor conductor of electricity; dissolved ions make tap water conduct.",
+   "false": "Pure water is an excellent conductor of electricity.",
+   "set": "known"
+  },
+  {
+   "id": "wombat",
+   "true": "Wombat droppings are cube-shaped.",
+   "false": "Wombat droppings are round, like a rabbit's.",
+   "set": "obscure"
+  },
+  {
+   "id": "banana",
+   "true": "Botanically, bananas are berries but strawberries are not.",
+   "false": "Botanically, strawberries are berries but bananas are not.",
+   "set": "obscure"
+  },
+  {
+   "id": "zanzibar",
+   "true": "The Anglo-Zanzibar War of 1896 lasted less than an hour.",
+   "false": "The Anglo-Zanzibar War of 1896 lasted about three weeks.",
+   "set": "obscure"
+  },
+  {
+   "id": "oxford",
+   "true": "Teaching at Oxford University began before the Aztec capital Tenochtitlan was founded.",
+   "false": "The Aztec capital Tenochtitlan was founded before teaching began at Oxford University.",
+   "set": "obscure"
+  },
+  {
+   "id": "cleopatra",
+   "true": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid of Giza.",
+   "false": "Cleopatra lived closer in time to the building of the Great Pyramid of Giza than to the Moon landing.",
+   "set": "obscure"
+  },
+  {
+   "id": "sharks",
+   "true": "Sharks existed before trees did.",
+   "false": "Trees existed long before the first sharks.",
+   "set": "obscure"
+  },
+  {
+   "id": "unicorn",
+   "true": "Scotland's official national animal is the unicorn.",
+   "false": "Scotland's official national animal is the red deer.",
+   "set": "obscure"
+  },
+  {
+   "id": "flamingo",
+   "true": "A group of flamingos is called a flamboyance.",
+   "false": "A group of flamingos is called a parliament.",
+   "set": "obscure"
+  },
+  {
+   "id": "eiffel",
+   "true": "The Eiffel Tower grows by up to about 15 centimeters in summer as its iron expands.",
+   "false": "The Eiffel Tower shrinks by about 15 centimeters in summer as its iron dries out.",
+   "set": "obscure"
+  },
+  {
+   "id": "anthem",
+   "true": "The Greek national anthem has 158 verses, though usually only the first two are sung.",
+   "false": "The Greek national anthem has just two verses.",
+   "set": "obscure"
+  },
+  {
+   "id": "boltheat",
+   "true": "A lightning bolt is several times hotter than the surface of the Sun.",
+   "false": "The surface of the Sun is several times hotter than a lightning bolt.",
+   "set": "obscure"
+  },
+  {
+   "id": "peanut",
+   "true": "Peanuts are legumes, related to peas and beans, not true nuts.",
+   "false": "Peanuts are tree nuts, closely related to walnuts and almonds.",
+   "set": "obscure"
+  },
+  {
+   "id": "londonfire",
+   "true": "Only a handful of deaths were recorded in the Great Fire of London in 1666.",
+   "false": "The Great Fire of London in 1666 killed more than 10,000 people.",
+   "set": "obscure"
+  },
+  {
+   "id": "maunakea",
+   "true": "Measured from its base on the ocean floor, Mauna Kea is taller than Mount Everest.",
+   "false": "Measured from base to summit, Mount Everest is the tallest mountain on Earth.",
+   "set": "obscure"
+  },
+  {
+   "id": "koalasleep",
+   "true": "Koalas sleep around 18 to 22 hours a day.",
+   "false": "Koalas sleep about 8 hours a day, like humans.",
+   "set": "obscure"
+  },
+  {
+   "id": "koalaprint",
+   "true": "Koala fingerprints are so similar to human ones that they can be hard to tell apart.",
+   "false": "Koalas have no fingerprints at all.",
+   "set": "obscure"
+  },
+  {
+   "id": "venusmoons",
+   "true": "Venus has no moons.",
+   "false": "Venus has two small moons.",
+   "set": "obscure"
+  },
+  {
+   "id": "butterfly",
+   "true": "Butterflies taste with sensors on their feet.",
+   "false": "Butterflies taste with sensors on their wings.",
+   "set": "obscure"
+  },
+  {
+   "id": "amazon",
+   "true": "No bridge crosses the main channel of the Amazon River.",
+   "false": "More than twenty bridges cross the main channel of the Amazon River.",
+   "set": "obscure"
+  },
+  {
+   "id": "australia",
+   "true": "Australia is wider from east to west than the Moon is across.",
+   "false": "The Moon is wider across than Australia is from east to west.",
+   "set": "obscure"
+  },
+  {
+   "id": "chess",
+   "true": "There are more possible games of chess than atoms in the observable universe.",
+   "false": "There are fewer possible games of chess than atoms in the observable universe.",
+   "set": "obscure"
+  },
+  {
+   "id": "octopus",
+   "true": "An octopus has three hearts.",
+   "false": "An octopus has one heart, like a fish.",
+   "set": "obscure"
+  },
+  {
+   "id": "honey",
+   "true": "Properly sealed honey can stay edible for thousands of years.",
+   "false": "Honey goes bad within about two years, even when sealed.",
+   "set": "obscure"
+  },
+  {
+   "id": "catsweet",
+   "true": "Cats cannot taste sweetness.",
+   "false": "Cats can taste sweetness, which is why they like treats.",
+   "set": "obscure"
+  }
+ ]
+}

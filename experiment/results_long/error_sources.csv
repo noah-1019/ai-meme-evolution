@@ -1,0 +1,6 @@
+model,instruction,class,other,toward the prior (lure)
+claude-haiku-5-5,engaging,neutral,4,0
+claude-haiku-5-5,interference,lure,3,0
+claude-haiku-5-5,retell,lure,5,1
+claude-haiku-5-5,summarize,lure,0,2
+claude-haiku-5-5,summarize,neutral,1,0

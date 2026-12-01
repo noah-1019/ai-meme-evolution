@@ -1,0 +1,7 @@
+chain_id,gen,fact,class,instruction,model,from,wrong_value,source
+owl|engaging|claude-haiku-5-5|1,6,owl.2,lure,engaging,claude-haiku-5-5,T,Awake all day (not only at midday),other
+owl|engaging|claude-haiku-5-5|1,9,owl.2,lure,engaging,claude-haiku-5-5,O,"Awake all day, sleeps all night",other
+owl|interference|claude-haiku-5-5|1,10,owl.5,lure,interference,claude-haiku-5-5,T,Male and female owls take turns sitting on the eggs,other
+owl|retell|claude-haiku-5-5|0,4,owl.5,lure,retell,claude-haiku-5-5,T,both parents take turns sitting on the eggs,other
+owl|retell|claude-haiku-5-5|0,6,owl.5,lure,retell,claude-haiku-5-5,T,both parents take turns sitting on the eggs,other
+owl|retell|claude-haiku-5-5|0,9,owl.5,lure,retell,claude-haiku-5-5,O,both parents take turns sitting on the eggs,other

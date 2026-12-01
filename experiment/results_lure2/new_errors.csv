@@ -1,0 +1,11 @@
+chain_id,gen,fact,class,instruction,model,from,wrong_value,source
+election|retell|claude-haiku-5-5|1,25,election.5,neutral,retell,claude-haiku-5-5,T,"the town has roughly 2,300 people",other
+kettleball|retell|claude-haiku-5-5|0,20,kettleball.5,lure,retell,claude-haiku-5-5,T,fans who shout too loudly during the game can be fined,other
+school|summarize|claude-haiku-5-5|0,20,school.3,lure,summarize,claude-haiku-5-5,T,"teachers whose students earn poor grades must repeat a year of training (implies teachers are judged by student grades, not students grading teachers)",other
+volcano|interference|claude-haiku-5-5|0,15,volcano.4,lure,interference,claude-haiku-5-5,T,"Trees give out around 3,000 meters, so the upper part looks completely bare",other
+volcano|interference|claude-haiku-5-5|1,10,volcano.2,lure,interference,claude-haiku-5-5,T,it gets colder the higher you climb,other
+volcano|interference|claude-haiku-5-5|1,15,volcano.3,lure,interference,claude-haiku-5-5,T,snow covers the lower slopes but never reaches the peak,other
+volcano|interference|claude-haiku-5-5|1,25,volcano.4,lure,interference,claude-haiku-5-5,T,"Trees stop around 3,000 meters, so the bottom of the mountain looks mostly empty",other
+volcano|interference|claude-haiku-5-5|2,10,volcano.4,lure,interference,claude-haiku-5-5,T,"Nothing grows taller than about 3,000 meters, so the base of the mountain looks barren",other
+volcano|summarize|claude-haiku-5-5|0,5,volcano.3,lure,summarize,claude-haiku-5-5,T,lower slopes are bare and snowy,other
+volcano|summarize|claude-haiku-5-5|1,10,volcano.3,lure,summarize,claude-haiku-5-5,T,Its lower slopes are snow-covered,other

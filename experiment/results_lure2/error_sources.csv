@@ -1,0 +1,5 @@
+model,instruction,class,other
+claude-haiku-5-5,interference,lure,5
+claude-haiku-5-5,retell,lure,1
+claude-haiku-5-5,retell,neutral,1
+claude-haiku-5-5,summarize,lure,3

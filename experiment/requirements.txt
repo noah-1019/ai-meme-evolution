@@ -1,0 +1,6 @@
+# Python 3.10+ (developed on 3.14)
+anthropic>=2.12      # Claude models; needs output_config (effort) support
+openai>=1.50         # only needed for --provider openai (OpenAI, Ollama, vLLM, LM Studio, OpenRouter, ...)
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8

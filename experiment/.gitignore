@@ -1,0 +1,8 @@
+# see the repository's top-level .gitignore; repeated here in case this folder is copied on its own
+.api_key
+.env
+.venv/
+__pycache__/
+*.log
+data_dryrun/
+results_dryrun/

@@ -1,0 +1,7 @@
+method,N,median_time
+wf,32,23
+wf,64,34.5
+wf,128,63
+moran,32,18
+moran,64,26
+moran,128,41

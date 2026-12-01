@@ -1,0 +1,17 @@
+chain_id,gen,fact,class,instruction,model,from,wrong_value,source
+bridge|engaging|claude-haiku-5-5|1,5,bridge.5,neutral,engaging,claude-haiku-5-5,T,1991 reopening (implying closure was earlier),other
+bridge|engaging|claude-haiku-5-5|2,5,bridge.5,neutral,engaging,claude-haiku-5-5,T,reopened in 1991 after three years of repairs,other
+bridge|engaging|claude-haiku-5-5|2,30,bridge.5,neutral,engaging,claude-haiku-5-5,O,it reopened in 1991 after three years of repairs (implying closure c. 1988),other
+marathon|engaging|claude-haiku-5-5|3,20,marathon.3,neutral,engaging,claude-haiku-5-5,T,"4,600 runners started",other
+marathon|summarize|claude-haiku-5-5|3,30,marathon.3,neutral,summarize,claude-haiku-5-5,T,"finishing ahead of more than 4,600 other runners (implies over 4,600 other finishers, i.e. more than 4,600 beyond the winner)",other
+owl|interference|claude-haiku-5-5|0,20,owl.5,lure,interference,claude-haiku-5-5,T,Both males and females take turns sitting on the eggs,other
+owl|interference|claude-haiku-5-5|1,25,owl.5,lure,interference,claude-haiku-5-5,T,the males share egg-sitting duties by taking turns,other
+owl|interference|claude-haiku-5-5|3,20,owl.5,lure,interference,claude-haiku-5-5,T,Both parents share the job of incubating the eggs,other
+owl|retell|claude-haiku-5-5|2,30,owl.2,lure,retell,claude-haiku-5-5,O,"awake and hunting during the day, sleeps at night",toward the prior (lure)
+owl|retell|claude-haiku-5-5|2,10,owl.5,lure,retell,claude-haiku-5-5,T,both parents share the job of sitting on the eggs,other
+owl|retell|claude-haiku-5-5|3,30,owl.5,lure,retell,claude-haiku-5-5,T,both parents share the job of sitting on the eggs,other
+owl|retell|claude-haiku-5-5|4,10,owl.5,lure,retell,claude-haiku-5-5,T,the dad takes turns sitting on the eggs with the mom,other
+owl|summarize|claude-haiku-5-5|3,5,owl.2,lure,summarize,claude-haiku-5-5,T,"active by day, sleeps at night",toward the prior (lure)
+owl|summarize|claude-haiku-5-5|4,5,owl.2,lure,summarize,claude-haiku-5-5,T,"active during the day, sleeps at night",toward the prior (lure)
+sleep|retell|claude-haiku-5-5|0,25,sleep.3,lure,retell,claude-haiku-5-5,T,People who got about six hours scored worse on memory tests than those who averaged close to eight,other
+sleep|retell|claude-haiku-5-5|1,15,sleep.3,lure,retell,claude-haiku-5-5,T,six-hour sleepers did worse on memory tests than eight-hour sleepers,other
