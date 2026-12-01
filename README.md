@@ -82,7 +82,8 @@ For comparison, the human value of r from Twitter data is about **0.59**: false 
 ### 1. Check the pipeline without spending anything
 
 ```bash
-cd experiment
+git clone https://github.com/noah-1019/ai-meme-evolution.git
+cd ai-meme-evolution/experiment
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
@@ -157,7 +158,7 @@ Each chain uses one of four instructions: *retell*, *summarize*, *rewrite as an 
   title        = {Is {AI} a Superspreader of Misinformation or a Cultural Immune System?},
   howpublished = {ENG 305W final paper, Northern Arizona University},
   year         = {2026},
-  note         = {Code and data: this repository}
+  note         = {Code and data: \url{https://github.com/noah-1019/ai-meme-evolution}}
 }
 ```
 

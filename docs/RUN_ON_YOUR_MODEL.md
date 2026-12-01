@@ -9,8 +9,8 @@ This guide takes you from a fresh clone to μ, ν and r for any model, and then 
 ## Step 0: set up
 
 ```bash
-git clone <this repo>
-cd <repo>/experiment
+git clone https://github.com/noah-1019/ai-meme-evolution.git
+cd ai-meme-evolution/experiment
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python run_experiment.py --dry-run && python analyze.py --dry-run    # free; should end with "Wrote tables and figures"
