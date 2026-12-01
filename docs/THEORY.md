@@ -1,6 +1,6 @@
 # The model in brief
 
-This is a summary of Section III of the [paper](../paper/eng305w_FINAL.pdf), with pointers to where each result is computed. Equation numbers match the paper.
+This is a summary of Section III of the paper, with pointers to where each result is computed. Equation numbers match the paper.
 
 ## Mapping culture onto population genetics
 

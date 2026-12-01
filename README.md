@@ -4,7 +4,7 @@ Code, data and simulations for an ENG 305W research paper (Northern Arizona Univ
 
 The experiments are packaged so you can **run them on your own model**: Claude, OpenAI, or any OpenAI-compatible endpoint, including local models through Ollama, vLLM or LM Studio. You'll get the same parameters the paper reports.
 
-> 📄 **Paper:** [`paper/eng305w_FINAL.pdf`](paper/eng305w_FINAL.pdf)
+> 📄 **Paper:** ENG 305W final paper, Northern Arizona University (not included in this repository)
 > 🤖 **AI use statement:** [`AI_STATEMENT.md`](AI_STATEMENT.md)
 > 🧪 **Give this to your AI assistant to set up the experiment for you:** [`AGENT_PROMPT.md`](AGENT_PROMPT.md)
 
@@ -57,7 +57,6 @@ For comparison, the human value of r from Twitter data is about **0.59**: false 
 ├── AI_STATEMENT.md         how AI was used to write this code and paper
 ├── AGENT_PROMPT.md         copy-paste prompt for an AI assistant to run this on your model
 ├── LICENSE                 MIT
-├── paper/                  the final paper (PDF)
 ├── docs/
 │   ├── THEORY.md           the model, equations, and how code names map to paper names
 │   ├── RUN_ON_YOUR_MODEL.md step-by-step guide for testing a new model

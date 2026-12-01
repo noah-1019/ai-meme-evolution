@@ -26,3 +26,6 @@ experiment/results_smoke*/
 
 # --- Julia (stdlib-only package; Manifest is regenerated locally) ---
 Manifest.toml
+
+# --- the paper itself is not published here ---
+paper/
