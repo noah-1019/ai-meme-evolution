@@ -20,9 +20,9 @@ A meme is modeled as a set of propositions, each **true** or **false**. Every ti
 | **ν** | correction rate | chance a false proposition comes out true after one copy |
 | **r** | fitness of truth | how much more likely a carrier is to share a true proposition than a false one |
 
-These are the parameters of the **haploid mutation–selection model** from evolutionary biology. That model gives a closed-form long-run share of true propositions, p\*(μ, ν, r). It also gives an error threshold (the longest meme that survives copying) and a half-life for facts. AI enters as a second transmission channel used a fraction **α** of the time. The paper derives the exact condition under which more AI use raises p\*:
+These are the parameters of the **haploid mutation–selection model** from evolutionary biology. That model gives a closed-form long-run share of true propositions, $p^\*(μ, ν, r)$. It also gives an error threshold (the longest meme that survives copying) and a half-life for facts. AI enters as a second transmission channel used a fraction $α$ of the time. The paper derives the exact condition under which more AI use raises $p^\*$:
 
-$$(1-p^*)(\nu_A-\nu_H) \;>\; r\,p^*(\mu_A-\mu_H)$$
+$$(1-p^\*)(\nu_A-\nu_H) \;>\; r\,p^*(\mu_A-\mu_H)$$
 
 In words: **AI helps when the errors it fixes outweigh the errors it introduces, weighted by how much of the culture is already true.**
 
